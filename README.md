@@ -1,54 +1,19 @@
+# Raj Ambolikar
 
-<h1 align="center">RAMBO</h1>
+I build tools for developers. My recent work explores two questions about coding agents: which project decisions does an agent need for its next task, and which words can a prompt safely lose?
 
-<p align="center">
-  <b>Developer building full-stack apps and moving into Web3.</b><br/>
-  JavaScript · TypeScript · Python · React · Node.js
-</p>
+[Portfolio](https://rambo-portfolio.vercel.app/) · [Email](mailto:rambo4code@gmail.com) · [Learning goals](learning.md)
 
-<p align="center">
-  <a href="https://rambo-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-rambo--portfolio.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-</p>
+## Selected projects
 
----
+| Project | What you can explore |
+| --- | --- |
+| [**Shared Brain**](projects/shared-brain.md) | A Markdown workspace that turns a team’s decisions into cited, role-specific context for coding agents. |
+| [**Prompt Trim**](projects/prompt-trim.md) | A local prompt compressor that protects structured input and shows the token counts before and after each edit. |
+| [**PreySense**](projects/preysense.md) | A Windows utility adapted from G-Helper for Acer Predator laptops, with custom fan curves and a configurable telemetry overlay. |
 
-## 🔨 What I'm building
+## Tools I use
 
-- 🧱 Full-stack web apps with **React**, **Node.js** and **TypeScript**
-- 🚀 Content-driven sites with **Astro**, deployed on **Vercel**
-- 🌐 Going deep on **networking**: protocols, how data moves, and how it's secured
-
-<!-- TODO: replace these with your real projects, one line each, with links -->
-
----
-
-## ⚙️ Stack
-
-**Core**
-
-<img src="https://skillicons.dev/icons?i=js,ts,py,cpp" alt="Core stack" />
-
-**Workflow & deploy**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,figma,discord" alt="Workflow and deploy" />
-
-**Data & infrastructure**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,kubernetes,aws,railway" alt="Data and infrastructure" />
-
-**Frameworks & tooling**
-
-<img src="https://skillicons.dev/icons?i=react,astro,vue,vite,nodejs,express,tailwind" alt="Frameworks and tooling" />
-
-**Web3**
-
-<img src="https://skillicons.dev/icons?i=solidity" alt="Web3" />
-
-**Learning & Inspiration**
-
-<img src="https://skillicons.dev/icons?i=rust" alt="Learning and inspiration" />
-
-**Environment:** macOS · Linux · Windows &nbsp;|&nbsp; **Editors:** Antigravity · Cursor · Zed  
-**AI agents:** OpenCode · Hermes Agents
-
----
+**Desktop and web** · TypeScript, JavaScript, React, Electron, C# and .NET  
+**AI tooling** · Python, FastAPI, Markdown retrieval and tokenization  
+**Development** · Git, Vite and Vitest
